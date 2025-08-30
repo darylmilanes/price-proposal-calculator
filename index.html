@@ -188,6 +188,13 @@
       overflow:visible;
       padding-bottom:calc(var(--footnote-h) + 32px + env(safe-area-inset-bottom));
     }
+
+    /* Prevent iOS zoom on input focus */
+@media (max-width:480px){
+  input, textarea, select,
+  .cell-input { font-size:16px; }
+}
+
   }
 </style>
 </head>
